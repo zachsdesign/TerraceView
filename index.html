@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dr. Castay Guerra - 
+    Family Physician</title>
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      scroll-behavior: smooth;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #6528F7, #6528F7);
+      text-align: center;
+      padding: 80px 20px;
+      color: white;
+    }
+    header img.logo {
+      width: 350px;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    header img.hero {
+      width: 350px;
+      margin-top: 20px; }
+      @media (max-width: 768px) {
+  img.hero {
+    width: 100px;
+    margin-bottom: -83px;
+  }
+    } 
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .about {
+      background: #faf7fc;
+      text-align: center;
+    }
+    .about img {
+      margin-top: 20px;
+      max-width: 250px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .about h2 {
+        max-width: 700px;
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #6528F7;
+    }
+    .form-section {
+      text-align: center;
+    }
+    .form-section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #6528F7;
+    }
+    .form-section img {
+      max-width: 250px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 400px;
+      margin: auto;
+    }
+    input, button {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    button {
+      background: #6528F7;
+      color: white;
+      cursor: pointer;
+      border: none;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #6528F7;
+    }
+    .reviews {
+      margin-top: 40px;
+    }
+    .course {
+      background: #faf7fc;
+      text-align: center;
+    }
+    .course img {
+      max-width: 250px;
+      margin-bottom: 20px;
+    }
+    .course h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #6528F7;
+    }
+    .course p {
+      max-width: 700px;
+      margin: 10px auto;
+      line-height: 1.6;
+    }
+    .course .btn {
+      margin-top: 20px;
+      background: #6528F7;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1.1rem;
+      transition: 0.3s;
+    }
+    .course .btn:hover {
+      background: #6528F7;
+    }
+    footer {
+      background: #222;
+      color: #eee;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #6528F7;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Section 1 -->
+  <header>
+    <img src="Terracelogo.png" alt="Logo" class="logo">
+    <h1>Hi, I’m Dr. Castay Guerra<br></h1>
+    <p>Family Physician</p>
+    <img src="drcastay.png" alt="Dr. Castay" class="hero">
+  </header>
+
+  <!-- Section 2 -->
+  <section class="about">
+    <h2>About Me</h2>
+    <p>I’m a dedicated Family Physician with specialised training in Adult and Pediatric Emergency Medicine. 
+    I have a special interest in Postpartum Maternal Health and Baby Care, providing support to new mothers and their babies during this critical time.</p>
+    <p>Outside of my medical practice, I enjoy writing and fashion design, which inspire creativity and innovation in my work.</p>
+    <img src="drcastay2.png" alt="Dr. Castay About">
+  </section>
+
+  <!-- Section 3 -->
+  <section class="form-section">
+    <h2>Book an Appointment</h2>
+    <img src="drcastay3.png" alt="Booking">
+    <form id="appointmentForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="datetime-local" id="datetime" required>
+      <button type="submit">Submit</button>
+    </form>
+
+    <!-- Reviews -->
+    <!-- Google Reviews Plugin -->
+<div id="google-reviews" style="max-width:600px; margin:40px auto; padding:20px; background:#faf7fc; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+  <h2 style="text-align:center; color:#6528F7; margin-bottom:20px;">What Patients Say</h2>
+
+  <!-- Reviews will load here -->
+  <div id="reviews-container"></div>
+
+  <!-- Button to view all reviews -->
+  <div style="text-align:center; margin-top:20px;">
+    <a href="https://www.google.com/maps/place/Terrace+View+Family+Medical+Services/@10.641795,-61.446437" 
+       target="_blank" 
+       style="display:inline-block; padding:12px 20px; background:#6528F7; color:white; border-radius:8px; text-decoration:none;">
+       View All Google Reviews
+    </a>
+  </div>
+</div>
+
+<script>
+  // Example reviews (you can update or expand with real ones)
+  const reviews = [
+    {
+      name: "Mimi",
+      rating: 5,
+      text: "Dr Guerra took her time to listen to my concerns and she was very thorough. I would definitely recommend her.",
+      date: "5 months ago"
+    },
+    {
+      name: "Nikkisha",
+      rating: 5,
+      text: "Service was excellent a home away from home.",
+      date: "8 months ago"
+    },
+    {
+      name: "Tashan",
+      rating: 5,
+      text: "Excellent service.",
+      date: "1 year ago"
+    }
+  ];
+
+  function renderStars(rating) {
+    return "⭐".repeat(rating);
+  }
+
+  const container = document.getElementById("reviews-container");
+  reviews.forEach(r => {
+    const div = document.createElement("div");
+    div.style.marginBottom = "20px";
+    div.style.padding = "15px";
+    div.style.background = "#fff";
+    div.style.borderRadius = "10px";
+    div.style.boxShadow = "0 2px 6px rgba(0,0,0,0.08)";
+
+    div.innerHTML = `
+      <p style="margin:0; font-weight:bold; color:#7b2cbf;">${r.name}</p>
+      <p style="margin:5px 0;">${renderStars(r.rating)}</p>
+      <p style="margin:5px 0; line-height:1.4;">${r.text}</p>
+      <small style="color:gray;">${r.date}</small>
+    `;
+    container.appendChild(div);
+  });
+</script>
+
+  </section>
+
+  <!-- Section 4 -->
+  <section class="course">
+    <img src="babycourse.png" alt="Baby Course">
+    <h2>The Baby Course</h2>
+    <p>Drawn from the heart of a doctor who understands your journey, The Baby Course is a premiere course designed to give new parents the knowledge and confidence they need to raise their little ones from Day 1 to toddlerhood.</p>
+    <p>This course covers essential baby-care topics such as feeding, diapering, sleep routines, sleep safety, the emergency care of a choking child, infant CPR and much more!</p>
+    <p>If you’re a new parent looking for guidance and support, The Baby Course is for you!</p>
+    <button class="btn">Book Your Course Today</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    Powered by <a href="https://zachsdesigns.com" target="_blank">Zach's Designs</a>
+  </footer>
+
+  <script>
+    // WhatsApp integration for form
+    document.getElementById("appointmentForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      let name = document.getElementById("name").value;
+      let phone = document.getElementById("phone").value;
+      let email = document.getElementById("email").value;
+      let datetime = document.getElementById("datetime").value;
+      let msg = `Hello, I would like to book an appointment.%0A
+      Name: ${name}%0A
+      Phone: ${phone}%0A
+      Email: ${email}%0A
+      Date/Time: ${datetime}`;
+      window.open(`https://wa.me/18683768439?text=${msg}`, "_blank");
+    });
+  </script>
+
+</body>
+</html>
